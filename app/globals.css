@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #faf6f1; --ink: #171413; }
+html, body { background: var(--bg); color: var(--ink); }
+.container-edge { @apply max-w-6xl mx-auto px-4 md:px-6; }
+.prose-p { @apply text-base md:text-lg leading-relaxed text-neutral-700; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl border border-neutral-300 px-5 py-2.5 text-sm md:text-base shadow-sm hover:shadow transition; }
+.link { @apply underline underline-offset-4 decoration-neutral-400 hover:decoration-neutral-800; }
